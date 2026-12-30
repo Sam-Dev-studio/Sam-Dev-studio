@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="250" viewBox="0 0 420 250" role="img" aria-label="Frontdesk: Booking site, REST API and database">
+<style>text{font-family:Inter,'Segoe UI',Helvetica,Arial,sans-serif} .m{font:12px ui-monospace,Menlo,Consolas,monospace;white-space:pre}</style>
+<rect x="1" y="1" width="418" height="248" rx="16" fill="#0b0e1e" stroke="#2b3055"/>
+<rect x="26" y="1" width="90" height="3" fill="#3de6ff"/>
+<text x="26" y="34" font-size="10" letter-spacing="3" fill="#3de6ff">FULL STACK</text>
+<text x="26" y="66" font-size="25" font-weight="750" fill="#f7f5ff">Frontdesk</text>
+<text x="26" y="90" font-size="13" fill="#c6c4dc">Booking site, REST API and database</text>
+<rect x="14" y="112" width="392" height="124" rx="10" fill="#05060f"/><text x="26" y="138" class="m" fill="#3de6ff">$ npm start</text><text x="26" y="160" class="m" fill="#a9a6c0">GET  /api/slots?day=…     free times</text><text x="26" y="182" class="m" fill="#a9a6c0">POST /api/bookings        201 Created</text><text x="26" y="204" class="m" fill="#a9a6c0">POST /api/bookings        409 Conflict</text></svg>

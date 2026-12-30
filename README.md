@@ -1,52 +1,48 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/profile-banner.svg" alt="Sam Builds — Code, create, innovate." width="100%">
+  <img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/profile-banner.svg" alt="Sam Builds: I build things that actually run. Web, backend, apps and systems." width="100%">
 </div>
 
-<h2 align="center">Software Developer · Web Development · AI & Digital Solutions</h2>
-
 <p align="center">
-  I build responsive web experiences and practical digital products with a sharp eye for detail.
+  <b>Software developer</b> building for the web, the server and the terminal.
 </p>
 
 <p align="center">
-  <a href="https://sam-dev-studio.github.io/Sambuilds/"><strong>Explore the portfolio</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Sam-Dev-studio/Sambuilds">Browse the code</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Sam-Dev-studio/Sambuilds/issues">Start a project conversation</a>
+  <a href="https://sam-dev-studio.github.io/Sambuilds/"><img src="https://img.shields.io/badge/Live_portfolio-7c5cff?style=for-the-badge" alt="Live portfolio"></a>
+  <a href="https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html"><img src="https://img.shields.io/badge/Play_Afterglow-c04dff?style=for-the-badge" alt="Play Afterglow"></a>
+  <a href="https://github.com/Sam-Dev-studio/Sambuilds/issues"><img src="https://img.shields.io/badge/Start_a_project-0b7f99?style=for-the-badge" alt="Start a project"></a>
+  <a href="https://github.com/Sam-Dev-studio/Sambuilds/actions/workflows/ci.yml"><img src="https://github.com/Sam-Dev-studio/Sambuilds/actions/workflows/ci.yml/badge.svg" alt="CI status" height="28"></a>
 </p>
 
----
+## 🚀 Featured builds
 
-### Featured work
+<p align="center">
+  <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/frontdesk"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-frontdesk.svg" alt="Frontdesk: booking site with REST API and database" width="49%"></a>
+  <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/samsh"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-samsh.svg" alt="samsh: a Unix shell written in C" width="49%"></a>
+  <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/tally"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-tally.svg" alt="tally: offline expense tracker in Python" width="49%"></a>
+  <a href="https://sam-dev-studio.github.io/Sambuilds/"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-web.svg" alt="Sam Builds: concept sites and games" width="49%"></a>
+</p>
 
-| Build | What you can explore |
-| --- | --- |
-| [**Sam Builds — portfolio**](https://sam-dev-studio.github.io/Sambuilds/) | A collection of responsive web concepts across healthcare, hospitality, professional services, food, and technology. |
-| [**Afterglow**](https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html) | Two original browser games in a neon arcade setting. |
-| [**Source repository**](https://github.com/Sam-Dev-studio/Sambuilds) | Project code, design assets, and the live site source. |
+## 🧰 Toolkit
 
-*The business-site pages are self-initiated fictional concepts, presented to demonstrate design and front-end work.*
-
-### Build pulse
-
-<!-- PROFILE_PULSE:START -->
-<img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/profile-pulse.svg" alt="Automatically refreshed GitHub repository, star, fork, and language summary" width="100%">
-<!-- PROFILE_PULSE:END -->
-
-The card refreshes daily from public GitHub repository data using this profile's own GitHub Actions workflow.
-
-### Toolkit
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-0b1020?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-0b1020?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3">
+<p align="center">
+  <img src="https://img.shields.io/badge/C-0b1020?style=for-the-badge&logo=c&logoColor=A8B9CC" alt="C">
+  <img src="https://img.shields.io/badge/Python-0b1020?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
   <img src="https://img.shields.io/badge/JavaScript-0b1020?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Node.js-0b1020?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js">
+  <img src="https://img.shields.io/badge/SQLite-0b1020?style=for-the-badge&logo=sqlite&logoColor=44A8E0" alt="SQLite">
+  <img src="https://img.shields.io/badge/HTML5-0b1020?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-0b1020?style=for-the-badge&logo=css&logoColor=663399" alt="CSS">
   <img src="https://img.shields.io/badge/Git-0b1020?style=for-the-badge&logo=git&logoColor=F05032" alt="Git">
 </p>
 
-### Available for web projects
+## 📊 Language mix
 
-Have an idea for a website or digital product? [Share a short project brief](https://github.com/Sam-Dev-studio/Sambuilds/issues) and let's talk through the direction.
+<!-- PROFILE_PULSE:START -->
+<img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/profile-pulse.svg" alt="Automatically refreshed language mix across public repositories" width="100%">
+<!-- PROFILE_PULSE:END -->
 
-<p align="center"><i>Building useful things, one thoughtful detail at a time.</i></p>
+## 🤝 Let's build something
+
+Have an idea for a website, app or tool? [Send a short brief](https://github.com/Sam-Dev-studio/Sambuilds/issues) and let's talk it through.
+
+<p align="center"><i>Build it. Test it. Ship it.</i></p>
