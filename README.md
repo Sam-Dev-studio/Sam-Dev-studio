@@ -20,7 +20,7 @@
 
 ## Selected work
 
-Five self-initiated website concepts. Each explores a distinct visual direction and responsive front-end experience.
+Five self-initiated website concepts and an original two-mode browser game, each exploring a distinct visual or interactive direction.
 
 | Project | Direction | Live preview |
 | --- | --- | --- |
@@ -29,6 +29,7 @@ Five self-initiated website concepts. Each explores a distinct visual direction 
 | **Northline Legal** | Professional services | [View concept](https://sam-dev-studio.github.io/Sambuilds/sites/northline-legal.html) |
 | **Ember & Oak** | Food and dining | [View concept](https://sam-dev-studio.github.io/Sambuilds/sites/ember-and-oak.html) |
 | **Arcform Digital** | Technology | [View concept](https://sam-dev-studio.github.io/Sambuilds/sites/arcform-digital.html) |
+| **Afterglow** | Interactive | [Play two games](https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html) |
 
 *These are fictional portfolio concepts—not client businesses or production services.*
 
