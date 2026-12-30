@@ -1,6 +1,11 @@
 name: Refresh profile pulse
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-pulse.yml"
+      - "scripts/update_profile_pulse.py"
   workflow_dispatch:
   schedule:
     - cron: "17 8 * * *"
