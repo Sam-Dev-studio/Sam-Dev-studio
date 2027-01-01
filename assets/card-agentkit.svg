@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="200" viewBox="0 0 560 200" role="img">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#c04dff"/><stop offset="1" stop-color="#3de6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="200" rx="18" fill="#0b1020" stroke="url(#g)" stroke-opacity=".5"/>
+  <text x="28" y="48" fill="#c04dff" font-family="ui-monospace,Menlo,monospace" font-size="13" letter-spacing="2">AI</text>
+  <text x="28" y="92" fill="#f3f4ff" font-family="Inter,Segoe UI,sans-serif" font-size="28" font-weight="700">agentkit</text>
+  <text x="28" y="128" fill="#b8c0d9" font-family="Inter,Segoe UI,sans-serif" font-size="15">Local skill runner for coding agents</text>
+  <text x="28" y="168" fill="#8f9ab8" font-family="ui-monospace,Menlo,monospace" font-size="13">python3 agentkit.py prompt grill-me "..."</text>
+</svg>
