@@ -2,25 +2,79 @@
   <img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/profile-banner.svg" alt="Sam Builds: I build things that actually run. Web, backend, apps and systems." width="100%">
 </div>
 
-<p align="center">
-  <b>Software developer</b> building for the web, the server and the terminal.
-</p>
+```text
+$ whoami
+sam · software developer
+
+$ focus
+systems · games · web · ai & digital solutions
+
+$ status
+building things that actually run
+```
 
 <p align="center">
-  <a href="https://sam-dev-studio.github.io/Sambuilds/"><img src="https://img.shields.io/badge/Live_portfolio-7c5cff?style=for-the-badge" alt="Live portfolio"></a>
-  <a href="https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html"><img src="https://img.shields.io/badge/Play_Afterglow-c04dff?style=for-the-badge" alt="Play Afterglow"></a>
+  <a href="https://sam-dev-studio.github.io/Sambuilds/"><img src="https://img.shields.io/badge/Live_portfolio-0b1020?style=for-the-badge&logoColor=3de6ff&color=0b1020" alt="Live portfolio"></a>
+  <a href="https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html"><img src="https://img.shields.io/badge/Play_Afterglow-0b1020?style=for-the-badge&color=0b1020" alt="Play Afterglow"></a>
+  <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software"><img src="https://img.shields.io/badge/Systems_&_software-0b1020?style=for-the-badge&color=0b1020" alt="Systems and software"></a>
   <a href="https://github.com/Sam-Dev-studio/Sambuilds/issues"><img src="https://img.shields.io/badge/Start_a_project-0b7f99?style=for-the-badge" alt="Start a project"></a>
-  <a href="https://github.com/Sam-Dev-studio/Sambuilds/actions/workflows/ci.yml"><img src="https://github.com/Sam-Dev-studio/Sambuilds/actions/workflows/ci.yml/badge.svg" alt="CI status" height="28"></a>
 </p>
 
-## 🚀 Featured builds
+---
 
-<p align="center">
-  <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/frontdesk"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-frontdesk.svg" alt="Frontdesk: booking site with REST API and database" width="49%"></a>
-  <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/samsh"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-samsh.svg" alt="samsh: a Unix shell written in C" width="49%"></a>
-  <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/tally"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-tally.svg" alt="tally: offline expense tracker in Python" width="49%"></a>
-  <a href="https://sam-dev-studio.github.io/Sambuilds/"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-web.svg" alt="Sam Builds: concept sites and games" width="49%"></a>
-</p>
+## 🖥️ Systems
+
+Low-level and backend work — things that run close to the metal or the server.
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**samsh**](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/samsh) | Unix-style shell written from scratch | **C** |
+| [**frontdesk**](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/frontdesk) | Booking system with REST API + DB | Node.js, SQLite |
+| [**tally**](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/tally) | Offline expense tracker | Python, SQLite |
+
+```text
+$ ./samsh
+samsh> help
+built-in commands · pipes · redirection · basic job control
+```
+
+## 🎮 Games
+
+Interactive experiments in the browser.
+
+| Project | Type | Play |
+| --- | --- | --- |
+| [**Afterglow**](https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html) | Two-mode browser game | [Play now](https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html) |
+
+More game concepts live under the [games](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/games) and [sites](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/sites) folders in the portfolio.
+
+## 🤖 AI & digital solutions
+
+Exploring practical AI tooling, agents, and digital products that ship.
+
+**Current direction**
+- Building with agents and skills frameworks
+- Reverse-engineering and understanding systems with AI assistance
+- Turning ideas into working web + backend products
+
+**Repos I’m studying / using**
+- [morluto/rea](https://github.com/morluto/rea) — reverse-engineer apps & binaries with evidence
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) — AI that actually does things on your machine
+- [mattpocock/skills](https://github.com/mattpocock/skills) — composable skills for coding agents
+- [obra/superpowers](https://github.com/obra/superpowers) — full development flow with agents
+- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) — rebuild core systems from scratch
+- [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) — system design patterns
+
+## 🌐 Web concepts
+
+Portfolio sites and interactive pieces:
+
+- [Atelier Dental](https://sam-dev-studio.github.io/Sambuilds/sites/atelier-dental.html)
+- [Solstice House](https://sam-dev-studio.github.io/Sambuilds/sites/solstice-house.html)
+- [Northline Legal](https://sam-dev-studio.github.io/Sambuilds/sites/northline-legal.html)
+- [Ember & Oak](https://sam-dev-studio.github.io/Sambuilds/sites/ember-and-oak.html)
+- [Arcform Digital](https://sam-dev-studio.github.io/Sambuilds/sites/arcform-digital.html)
+- [Full portfolio](https://sam-dev-studio.github.io/Sambuilds/)
 
 ## 🧰 Toolkit
 
@@ -35,36 +89,20 @@
   <img src="https://img.shields.io/badge/Git-0b1020?style=for-the-badge&logo=git&logoColor=F05032" alt="Git">
 </p>
 
-## 📊 Language mix
+## 📡 Profile signal
 
 <!-- PROFILE_PULSE:START -->
 <img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/profile-pulse.svg" alt="Automatically refreshed language mix across public repositories" width="100%">
 <!-- PROFILE_PULSE:END -->
 
-## 📚 Useful repositories
-
-Curated high-value public repos that support the kind of work I do (web, systems, Python, and AI tooling):
-
-**Learning & foundations**
-- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) — rebuild classic technologies from scratch
-- [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) — system design and architecture
-- [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) — structured curriculum
-- [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) — free books and references
-
-**Web & APIs**
-- [public-apis/public-apis](https://github.com/public-apis/public-apis) — free public APIs for prototypes
-- [github/gitignore](https://github.com/github/gitignore) — solid starter .gitignore templates
-
-**AI / agents & modern tooling**
-- [morluto/rea](https://github.com/morluto/rea) — reverse-engineer apps and binaries with evidence
-- [openclaw/openclaw](https://github.com/openclaw/openclaw) — practical AI agent that runs on your machine
-- [mattpocock/skills](https://github.com/mattpocock/skills) — composable skills for coding agents
-- [obra/superpowers](https://github.com/obra/superpowers) — agent skills framework for full development flow
-
-These are reference and learning links only — not part of this portfolio's own code.
+```text
+Language mix is auto-updated from public repos.
+More contribution history → stronger signal over time.
+```
 
 ## 🤝 Let's build something
 
-Have an idea for a website, app or tool? [Send a short brief](https://github.com/Sam-Dev-studio/Sambuilds/issues) and let's talk it through.
+Website, game, system tool, or AI-assisted product?  
+[Open a short brief](https://github.com/Sam-Dev-studio/Sambuilds/issues) and we can talk it through.
 
 <p align="center"><i>Build it. Test it. Ship it.</i></p>
