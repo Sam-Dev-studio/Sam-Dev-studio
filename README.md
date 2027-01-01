@@ -41,6 +41,28 @@
 <img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/profile-pulse.svg" alt="Automatically refreshed language mix across public repositories" width="100%">
 <!-- PROFILE_PULSE:END -->
 
+## 📚 Useful repositories
+
+Curated high-value public repos that support the kind of work I do (web, systems, Python, and AI tooling):
+
+**Learning & foundations**
+- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) — rebuild classic technologies from scratch
+- [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) — system design and architecture
+- [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) — structured curriculum
+- [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) — free books and references
+
+**Web & APIs**
+- [public-apis/public-apis](https://github.com/public-apis/public-apis) — free public APIs for prototypes
+- [github/gitignore](https://github.com/github/gitignore) — solid starter .gitignore templates
+
+**AI / agents & modern tooling**
+- [morluto/rea](https://github.com/morluto/rea) — reverse-engineer apps and binaries with evidence
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) — practical AI agent that runs on your machine
+- [mattpocock/skills](https://github.com/mattpocock/skills) — composable skills for coding agents
+- [obra/superpowers](https://github.com/obra/superpowers) — agent skills framework for full development flow
+
+These are reference and learning links only — not part of this portfolio's own code.
+
 ## 🤝 Let's build something
 
 Have an idea for a website, app or tool? [Send a short brief](https://github.com/Sam-Dev-studio/Sambuilds/issues) and let's talk it through.
