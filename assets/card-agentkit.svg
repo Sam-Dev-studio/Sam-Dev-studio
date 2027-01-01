@@ -1,12 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="200" viewBox="0 0 560 200" role="img">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#c04dff"/><stop offset="1" stop-color="#3de6ff"/>
-    </linearGradient>
-  </defs>
-  <rect width="560" height="200" rx="18" fill="#0b1020" stroke="url(#g)" stroke-opacity=".5"/>
-  <text x="28" y="48" fill="#c04dff" font-family="ui-monospace,Menlo,monospace" font-size="13" letter-spacing="2">AI</text>
-  <text x="28" y="92" fill="#f3f4ff" font-family="Inter,Segoe UI,sans-serif" font-size="28" font-weight="700">agentkit</text>
-  <text x="28" y="128" fill="#b8c0d9" font-family="Inter,Segoe UI,sans-serif" font-size="15">Local skill runner for coding agents</text>
-  <text x="28" y="168" fill="#8f9ab8" font-family="ui-monospace,Menlo,monospace" font-size="13">python3 agentkit.py prompt grill-me "..."</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="250" viewBox="0 0 560 250" role="img" aria-labelledby="title">
+<title id="title">agentkit — local skill runner for coding agents</title>
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8EF0C4"/><stop offset="1" stop-color="#4CCB9A"/></linearGradient></defs>
+<rect x="1" y="1" width="558" height="248" rx="18" fill="#081A13" stroke="#315343"/>
+<rect x="1" y="1" width="558" height="4" rx="2" fill="url(#a)"/>
+<text x="28" y="40" fill="#8FE5BD" font-family="ui-monospace,Menlo,monospace" font-size="12" letter-spacing="2">DEVELOPER TOOLING  /  PYTHON</text>
+<text x="28" y="91" fill="#F1FBF5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="31" font-weight="750">agentkit</text>
+<text x="28" y="123" fill="#B0C5B9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">A local Markdown skill runner for coding agents.</text>
+<text x="28" y="203" fill="#8FE5BD" font-family="ui-monospace,Menlo,monospace" font-size="11" letter-spacing="1">OFFLINE  ·  COMPOSABLE SKILLS  ·  NO API KEY</text>
+<g transform="translate(356 47)">
+  <rect x="0" y="0" width="168" height="150" rx="10" fill="#102B20" stroke="#456C58"/>
+  <text x="13" y="23" fill="#8FE5BD" font-family="ui-monospace,monospace" font-size="10">skills/</text>
+  <path d="M13 36H155" stroke="#315343"/>
+  <g font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#DAEEE2">
+    <text x="16" y="59">› grill-me.md</text>
+    <text x="16" y="81">› ship-check.md</text>
+    <text x="16" y="103">› debug-loop.md</text>
+    <text x="16" y="125">› api-design.md</text>
+  </g>
+</g>
 </svg>
