@@ -1,92 +1,92 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/profile-banner.svg" alt="Sam Builds — I build things that actually run." width="100%">
+  <img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/profile-banner.svg" alt="Sam Builds — Useful software. Built carefully." width="100%">
 
   <p>
-    <a href="https://sam-dev-studio.github.io/Sambuilds/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore%20my%20work-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore portfolio"></a>
-    <a href="https://github.com/Sam-Dev-studio/Sambuilds/issues"><img src="https://img.shields.io/badge/PROJECT%20INQUIRIES-Let's%20talk-0e7490?style=for-the-badge&logo=github" alt="Project inquiries"></a>
+    <a href="https://sam-dev-studio.github.io/Sambuilds/">Portfolio</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/Sam-Dev-studio/Sambuilds/issues/new?template=project-inquiry.yml">Start a project</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/Sam-Dev-studio/Sambuilds">Source code</a>
   </p>
+
+  <a href="https://github.com/Sam-Dev-studio/Sambuilds/actions/workflows/ci.yml"><img src="https://github.com/Sam-Dev-studio/Sambuilds/actions/workflows/ci.yml/badge.svg" alt="Portfolio project tests"></a>
 </div>
 
 ---
 
-## About
+## What I build
 
-I'm Sam, a software developer interested in building practical software — from low-level systems tools to web applications and AI-assisted workflows.
+I'm Sam, a software developer focused on useful web experiences, business workflows, and practical developer tools.
 
-I care about understanding how things work, writing maintainable code, testing what I build, and shipping useful results.
-
-```text
-$ focus
-systems programming · backend · web · developer tools
-
-$ workflow
-understand → design → build → test → improve
-
-$ principle
-make it useful. make it reliable. make it work.
-```
+I like taking a clear problem from first sketch to working software: understanding the user, keeping the interface simple, and testing the important paths before calling something finished.
 
 ## Selected work
 
-A few projects from my workshop. Each project links to its source; live demos are included where available.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://sam-dev-studio.github.io/Sambuilds/">
+        <img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-web.svg" alt="Web concepts — five fictional responsive business-site concepts" width="100%">
+      </a>
+      <h3>Web concepts</h3>
+      <p>Five self-directed website concepts across healthcare, hospitality, legal services, dining, and digital products. Each is a design and build exercise, not a commissioned client project.</p>
+      <p><a href="https://sam-dev-studio.github.io/Sambuilds/">View the concepts →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/frontdesk">
+        <img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-frontdesk.svg" alt="Frontdesk — booking system prototype with REST API and SQLite" width="100%">
+      </a>
+      <h3>frontdesk</h3>
+      <p>A runnable booking-system prototype with a customer booking flow, staff view, REST API, and SQLite storage. Designed to practise validation, booking rules, and safe data handling.</p>
+      <p><a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/frontdesk">Read the code and run it locally →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/samsh">
+        <img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-samsh.svg" alt="samsh — compact Unix-style shell written in C11" width="100%">
+      </a>
+      <h3>samsh</h3>
+      <p>A compact Unix-style shell written in C11. Implements pipelines, input/output redirection, built-ins, and background commands.</p>
+      <p><a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/samsh">Explore the implementation →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/agentkit">
+        <img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-agentkit.svg" alt="agentkit — offline Markdown skill runner for coding agents" width="100%">
+      </a>
+      <h3>agentkit</h3>
+      <p>A local Markdown skill runner for coding-agent workflows. Skills can be listed, inspected, and turned into prompts without network calls or API keys.</p>
+      <p><a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/agentkit">Explore the tool and skills →</a></p>
+    </td>
+  </tr>
+</table>
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [**samsh**](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/samsh) | Unix-style shell with pipes, redirection and job control | C |
-| [**frontdesk**](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/frontdesk) | Booking application with a REST API and database | Node.js · SQLite |
-| [**agentkit**](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/agentkit) | Local skill runner for coding-agent workflows | Python |
-| [**pulse**](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/pulse) | Terminal-based system status utility | Python |
-| [**forge**](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/forge) | Project scaffolding tool for multiple project types | Python |
-| [**tally**](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/tally) | Offline-first personal expense tracker | Python · SQLite |
+## More engineering work
 
-### Interactive work
+- **[pulse](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/pulse)** — terminal view of CPU load, memory, uptime, and process count.
+- **[forge](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/forge)** — scaffolds small Python CLI, C, and Node.js projects with starter tests.
+- **[tally](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/tally)** — offline terminal expense tracker using local SQLite storage.
 
-- [Neon Dash — play in browser](https://sam-dev-studio.github.io/Sambuilds/games/neon-dash.html)
-- [Afterglow — play in browser](https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html)
-- [Browse web design concepts](https://sam-dev-studio.github.io/Sambuilds/#sites)
+I also build small browser experiments, including [Neon Dash](https://sam-dev-studio.github.io/Sambuilds/games/neon-dash.html) and [Afterglow](https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html).
 
-<details>
-  <summary><strong>More about the web concepts</strong></summary>
+## Tools I use
 
-  These are self-directed design and development concepts, not commissioned client projects.
-
-  - [Atelier Dental](https://sam-dev-studio.github.io/Sambuilds/sites/atelier-dental.html)
-  - [Solstice House](https://sam-dev-studio.github.io/Sambuilds/sites/solstice-house.html)
-  - [Northline Legal](https://sam-dev-studio.github.io/Sambuilds/sites/northline-legal.html)
-  - [Ember & Oak](https://sam-dev-studio.github.io/Sambuilds/sites/ember-and-oak.html)
-  - [Arcform Digital](https://sam-dev-studio.github.io/Sambuilds/sites/arcform-digital.html)
-</details>
-
-## Technologies
-
-<p>
-  <img src="https://img.shields.io/badge/C-111827?style=flat-square&logo=c&logoColor=A8B9CC" alt="C">
-  <img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB" alt="Python">
-  <img src="https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js">
-  <img src="https://img.shields.io/badge/SQLite-111827?style=flat-square&logo=sqlite&logoColor=44A8E0" alt="SQLite">
-  <img src="https://img.shields.io/badge/HTML5-111827?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-111827?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3">
-  <img src="https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=F05032" alt="Git">
-</p>
+**C** · **Python** · **JavaScript** · **Node.js** · **SQLite** · **HTML** · **CSS** · **Git**
 
 ## How I work
 
-- **Clarity first:** understand the problem before choosing a tool.
-- **Evidence over claims:** test features and document what works.
-- **Small, complete increments:** prefer reliable delivery over unfinished complexity.
-- **Keep learning:** study fundamentals and apply them in real projects.
+- **Start with the problem.** Agree on the outcome before choosing a technology.
+- **Build in verifiable steps.** Keep changes small and test the important behaviour.
+- **Be clear about the result.** Document what works, what is limited, and what remains.
 
-## Work with me
+## Have a project in mind?
 
-Have a software idea, a website requirement, or a tool that needs building?
+Send a short brief using the [project inquiry form](https://github.com/Sam-Dev-studio/Sambuilds/issues/new?template=project-inquiry.yml). Tell me what problem you need solved, who will use it, and what a good result looks like.
 
-Open a [project inquiry](https://github.com/Sam-Dev-studio/Sambuilds/issues) with the goal, key requirements, and desired timeline. I'll review the brief and respond with the next steps.
+<sub>Project inquiries are public GitHub issues. Please do not include passwords, private customer data, or confidential business information.</sub>
 
 <div align="center">
 
-**Build it. Test it. Ship it.**
-
-<sub>Sam · Software Developer · Ethiopia</sub>
+**Understand the problem. Build the right thing.**
 
 </div>
