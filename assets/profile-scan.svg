@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title">
+<title id="title">Profile scan — Sam Dev Studio</title>
+<defs>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#3de6ff"/><stop offset="1" stop-color="#c04dff"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#0d1424"/><stop offset="1" stop-color="#080c16"/>
+  </linearGradient>
+</defs>
+<style>
+  .label{font:12px ui-monospace,Menlo,Consolas,monospace;fill:#7dd3fc}
+  .value{font:13px ui-monospace,Menlo,Consolas,monospace;fill:#e2e8f0}
+  .title{font:600 14px ui-monospace,Menlo,Consolas,monospace;fill:#67e8f9;letter-spacing:2px}
+  .dim{fill:#94a3b8}
+  .scan{animation:scan 3.5s ease-in-out infinite}
+  @keyframes scan{0%,100%{opacity:.15}50%{opacity:.55}}
+  @media (prefers-reduced-motion:reduce){.scan{animation:none;opacity:.35}}
+</style>
+<rect width="960" height="280" rx="16" fill="url(#panel)" stroke="url(#edge)" stroke-opacity=".45"/>
+<rect x="1" y="1" width="958" height="3" rx="1" fill="url(#edge)" opacity=".8"/>
+
+<!-- left radar-ish mark -->
+<g transform="translate(40,40)">
+  <circle cx="90" cy="90" r="78" fill="none" stroke="#3de6ff" stroke-opacity=".15"/>
+  <circle cx="90" cy="90" r="58" fill="none" stroke="#3de6ff" stroke-opacity=".2"/>
+  <circle cx="90" cy="90" r="38" fill="none" stroke="#c04dff" stroke-opacity=".25"/>
+  <circle class="scan" cx="90" cy="90" r="18" fill="#3de6ff" fill-opacity=".2" stroke="#3de6ff" stroke-opacity=".6"/>
+  <text x="90" y="96" text-anchor="middle" class="title" style="letter-spacing:1px;font-size:11px">SAM</text>
+</g>
+
+<!-- identity panel -->
+<text class="title" x="240" y="48">PROFILE SCAN</text>
+<text class="label" x="240" y="78">subject</text>
+<text class="value" x="340" y="78">Sam · Software Developer</text>
+<text class="label" x="240" y="104">focus</text>
+<text class="value" x="340" y="104">Systems · Games · AI · Web</text>
+<text class="label" x="240" y="130">stack</text>
+<text class="value" x="340" y="130">C · Python · JavaScript · Node · SQLite</text>
+<text class="label" x="240" y="156">ship style</text>
+<text class="value" x="340" y="156">build · test · ship</text>
+
+<!-- metrics -->
+<g transform="translate(240,180)">
+  <rect width="160" height="56" rx="10" fill="#0b1220" stroke="#3de6ff33"/>
+  <text class="label" x="14" y="22">systems tools</text>
+  <text class="value" x="14" y="44">samsh · pulse · forge</text>
+</g>
+<g transform="translate(416,180)">
+  <rect width="160" height="56" rx="10" fill="#0b1220" stroke="#c04dff33"/>
+  <text class="label" x="14" y="22">ai toolkit</text>
+  <text class="value" x="14" y="44">agentkit + skills</text>
+</g>
+<g transform="translate(592,180)">
+  <rect width="160" height="56" rx="10" fill="#0b1220" stroke="#3de6ff33"/>
+  <text class="label" x="14" y="22">games live</text>
+  <text class="value" x="14" y="44">neon-dash · afterglow</text>
+</g>
+
+<text class="dim" x="40" y="258" style="font:11px ui-monospace,Menlo,monospace">Every panel is static SVG — no workflows required for this card.</text>
+</svg>

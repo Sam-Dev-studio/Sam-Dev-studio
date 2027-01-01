@@ -21,42 +21,48 @@ build it · test it · ship it
   <a href="https://github.com/Sam-Dev-studio/Sambuilds/issues"><img src="https://img.shields.io/badge/Start_a_project-0b7f99?style=for-the-badge" alt="Start a project"></a>
 </p>
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/profile-scan.svg" alt="Profile scan" width="100%">
+</div>
+
 ---
 
 ## 🖥️ Systems
 
-Low-level tools and services that run on the machine or the server.
+Tools that run on the machine or the server — written, tested, and documented.
 
 <p align="center">
-  <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/samsh"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-samsh.svg" alt="samsh: Unix shell in C" width="49%"></a>
-  <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/pulse"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-pulse.svg" alt="pulse: systems status" width="49%"></a>
-  <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/frontdesk"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-frontdesk.svg" alt="frontdesk: booking API" width="49%"></a>
-  <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/tally"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-tally.svg" alt="tally: expense tracker" width="49%"></a>
+  <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/samsh"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-samsh.svg" alt="samsh" width="49%"></a>
+  <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/pulse"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-pulse.svg" alt="pulse" width="49%"></a>
+  <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/forge"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-forge.svg" alt="forge" width="49%"></a>
+  <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/frontdesk"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-frontdesk.svg" alt="frontdesk" width="49%"></a>
+  <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/tally"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-tally.svg" alt="tally" width="49%"></a>
 </p>
 
 ```text
-samsh   — Unix-style shell (C11): pipes, redirection, jobs
-pulse   — CPU / memory / uptime in the terminal (Python)
-frontdesk — booking site + REST API + SQLite (Node)
-tally   — offline expense tracker (Python + SQLite)
+samsh     Unix-style shell in C11 (pipes, redirection, jobs)
+pulse     CPU / memory / uptime in the terminal
+forge     scaffold python-cli · c-tool · node-api
+frontdesk booking site + REST API + SQLite
+tally     offline expense tracker (Python + SQLite)
 ```
 
 ## 🤖 AI
 
-Practical agent tooling — not demos, workflows you can run locally.
+Local agent workflows you can run without API keys.
 
 <p align="center">
-  <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/agentkit"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-agentkit.svg" alt="agentkit: local skill runner" width="49%"></a>
+  <a href="https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/agentkit"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-agentkit.svg" alt="agentkit" width="49%"></a>
 </p>
 
-**agentkit** loads Markdown skills, shows them, and builds prompts for coding agents.
+**agentkit** loads Markdown skills and builds prompts for coding agents.
 
 ```bash
 python3 agentkit.py list
 python3 agentkit.py prompt grill-me "Add a booking form with validation"
 ```
 
-Ships with skills like `grill-me` (requirements interview) and `ship-check` (pre-release checklist).
+**Skills included:** `grill-me` · `ship-check` · `debug-loop` · `api-design` · `game-feel`
 
 **Studying / using**
 - [morluto/rea](https://github.com/morluto/rea) · [openclaw/openclaw](https://github.com/openclaw/openclaw)
@@ -66,11 +72,11 @@ Ships with skills like `grill-me` (requirements interview) and `ship-check` (pre
 
 ## 🎮 Games
 
-Browser games with keyboard + touch support.
+Browser games with keyboard + touch.
 
 <p align="center">
   <a href="https://sam-dev-studio.github.io/Sambuilds/games/neon-dash.html"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-neon.svg" alt="Neon Dash" width="49%"></a>
-  <a href="https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-web.svg" alt="Afterglow and web concepts" width="49%"></a>
+  <a href="https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html"><img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/card-web.svg" alt="Afterglow" width="49%"></a>
 </p>
 
 | Game | Play |
@@ -79,8 +85,6 @@ Browser games with keyboard + touch support.
 | **Afterglow** — two-mode game | [Play](https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html) |
 
 ## 🌐 Web concepts
-
-Responsive portfolio sites (fictional businesses, real front-end craft):
 
 [Atelier Dental](https://sam-dev-studio.github.io/Sambuilds/sites/atelier-dental.html) ·
 [Solstice House](https://sam-dev-studio.github.io/Sambuilds/sites/solstice-house.html) ·
@@ -109,8 +113,8 @@ Responsive portfolio sites (fictional businesses, real front-end craft):
 <!-- PROFILE_PULSE:END -->
 
 ```text
-Auto-refreshed from public repos via GitHub Actions.
-More shipped code → stronger signal.
+Language mix auto-refreshes from public repos via GitHub Actions.
+Ship more → stronger signal.
 ```
 
 ## 🤝 Let's build something
