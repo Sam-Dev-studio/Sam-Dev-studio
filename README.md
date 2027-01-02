@@ -10,7 +10,7 @@
 
 <br>
 
-<a href="https://sam-dev-studio.github.io/Sambuilds/"><img src="https://img.shields.io/badge/Explore_my_work-42d8c3?style=for-the-badge&logo=googlechrome&logoColor=0c0c0d" alt="Explore my work"></a>
+<a href="https://sam-dev-studio.github.io/Sambuilds/"><img src="https://img.shields.io/badge/Explore_my_work-4f7bff?style=for-the-badge&logo=googlechrome&logoColor=0c0c0d" alt="Explore my work"></a>
 <a href="https://github.com/Sam-Dev-studio/Sambuilds/issues/new?template=project-inquiry.yml"><img src="https://img.shields.io/badge/Discuss_a_project-1a1a1c?style=for-the-badge&logo=github&logoColor=white" alt="Discuss a project"></a>
 
 <br><br>
@@ -85,6 +85,14 @@ I like starting with the goal, then making the smallest useful version clear and
 <p align="center">
   <img src="assets/now-building.svg" alt="Now: building useful web products, tools and automations for clients worldwide" width="100%">
 </p>
+
+## Contribution breakout
+
+<p align="center">
+  <img src="assets/contribution-breakout.svg" alt="Breakout game played over the contribution calendar" width="100%">
+</p>
+
+<sub>Each brick is a day of work. The ball breaks through the calendar and the board refreshes daily.</sub>
 
 ## Start a conversation
 
