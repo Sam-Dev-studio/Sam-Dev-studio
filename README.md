@@ -10,7 +10,7 @@
 
 <br>
 
-<a href="https://sam-dev-studio.github.io/Sambuilds/"><img src="https://img.shields.io/badge/Explore_my_work-f5b942?style=for-the-badge&logo=googlechrome&logoColor=0c0c0d" alt="Explore my work"></a>
+<a href="https://sam-dev-studio.github.io/Sambuilds/"><img src="https://img.shields.io/badge/Explore_my_work-42d8c3?style=for-the-badge&logo=googlechrome&logoColor=0c0c0d" alt="Explore my work"></a>
 <a href="https://github.com/Sam-Dev-studio/Sambuilds/issues/new?template=project-inquiry.yml"><img src="https://img.shields.io/badge/Discuss_a_project-1a1a1c?style=for-the-badge&logo=github&logoColor=white" alt="Discuss a project"></a>
 
 <br><br>
