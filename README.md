@@ -72,16 +72,16 @@ Also: [pulse](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/pul
 
 ## Work with me (remote, global clients)
 
-| What you need | What you get |
-|:--|:--|
-| **Website or landing page** | Responsive, accessible, with a clear message and contact path |
-| **Booking, intake or workflow tool** | A working prototype with validation, staff view and API |
-| **Developer tool or automation** | A small, tested CLI or GitHub Actions workflow |
-| **Fixed-scope first step** | Brief → prototype → honest estimate before any larger build |
+| What you need | Starting price (USD) | Typical timeline |
+|:--|:--|:--|
+| **Website or landing page** | from $400 | 1–2 weeks |
+| **Booking, intake or workflow prototype** | from $900 | 2–4 weeks |
+| **Developer tool or automation** | from $300 | 1–2 weeks |
+| **Hourly work (advice, reviews, fixes)** | $35 / hour | by agreement |
+
+Final price is confirmed in writing after your brief. Every quote includes a fixed first milestone, so you know what you pay for before the next step.
 
 **What to send me:** your goal, who will use it, the rough budget range and the date you need it by. A short message is enough.
-
-**What you own:** the code and the files. You get the repository from day one.
 
 **How it works:** send a brief → I reply with questions and a scope → you approve a fixed first milestone → I deliver and document it.
 
