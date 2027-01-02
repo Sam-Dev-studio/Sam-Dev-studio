@@ -68,25 +68,6 @@ More projects: [pulse](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/sof
 
 ## Play
 
-**Play Connect Four right here.** Click a ⬇️ arrow to drop a disc. The bot answers in about a minute, and every move is a real GitHub Action.
-
-<!-- C4:START -->
-<div align="center">
-
-| [⬇️ 1](https://github.com/Sam-Dev-studio/Sam-Dev-studio/issues/new?title=c4%7C1&body=Just+press+%22Create%22.+The+board+updates+in+about+a+minute.) | [⬇️ 2](https://github.com/Sam-Dev-studio/Sam-Dev-studio/issues/new?title=c4%7C2&body=Just+press+%22Create%22.+The+board+updates+in+about+a+minute.) | [⬇️ 3](https://github.com/Sam-Dev-studio/Sam-Dev-studio/issues/new?title=c4%7C3&body=Just+press+%22Create%22.+The+board+updates+in+about+a+minute.) | [⬇️ 4](https://github.com/Sam-Dev-studio/Sam-Dev-studio/issues/new?title=c4%7C4&body=Just+press+%22Create%22.+The+board+updates+in+about+a+minute.) | [⬇️ 5](https://github.com/Sam-Dev-studio/Sam-Dev-studio/issues/new?title=c4%7C5&body=Just+press+%22Create%22.+The+board+updates+in+about+a+minute.) | [⬇️ 6](https://github.com/Sam-Dev-studio/Sam-Dev-studio/issues/new?title=c4%7C6&body=Just+press+%22Create%22.+The+board+updates+in+about+a+minute.) | [⬇️ 7](https://github.com/Sam-Dev-studio/Sam-Dev-studio/issues/new?title=c4%7C7&body=Just+press+%22Create%22.+The+board+updates+in+about+a+minute.) |
-| :-:|:-:|:-:|:-:|:-:|:-:|:-: |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | 🟡 | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | 🔴 | ⚪ | ⚪ | ⚪ |
-
-Your turn: you are 🔴. Click an arrow above a column.<br><sub>Visitors 0 · Bot 0 · Draws 0</sub><br><sub>Last move: @Sam-Dev-studio played column 4, the bot answered in column 4</sub>
-
-</div>
-<!-- C4:END -->
-
 **Games to play in the browser:**
 
 | ♟️ Royal Chess | 🚀 Star Siege | 🏰 Citadel Defence | ⚡ Neon Dash | 🌅 Afterglow |
