@@ -80,26 +80,11 @@ Prefer commands? The [portfolio terminal](https://sam-dev-studio.github.io/Sambu
 
 I like starting with the goal, then making the smallest useful version clear and easy to use. My portfolio includes independent concepts and prototypes, and I label them that way so visitors can see what they are.
 
-## Contribution trail
+## Now
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/output/github-contribution-grid-snake.svg">
-  <img alt="Animated snake moving through Sam's GitHub contribution calendar" src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/output/github-contribution-grid-snake.svg" width="100%">
-</picture>
-
-<sub>The animation refreshes daily. You can also <a href="https://github.com/Sam-Dev-studio/Sam-Dev-studio/actions/workflows/contribution-snake.yml">run the update manually</a>.</sub>
-
-## What I offer
-
-| Need | Starting price (USD) | Typical timeline |
-|:--|:--|:--|
-| Website or landing page | from $400 | 1–2 weeks |
-| Booking, intake or workflow prototype | from $900 | 2–4 weeks |
-| Developer tool or automation | from $300 | 1–2 weeks |
-| Hourly work (advice, reviews, fixes) | $35 / hour | by agreement |
-
-Send a brief first. I reply with questions and a scope, and the final price is confirmed in writing before any work starts. Every project begins with a fixed first milestone.
+<p align="center">
+  <img src="assets/now-building.svg" alt="Now: building useful web products, tools and automations for clients worldwide" width="100%">
+</p>
 
 ## Start a conversation
 
