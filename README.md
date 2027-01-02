@@ -8,8 +8,6 @@
 
 **I design and build clear, responsive websites and practical software projects.**
 
-Based in Ethiopia · Amharic speaker · Improving my English
-
 <br>
 
 <a href="https://sam-dev-studio.github.io/Sambuilds/"><img src="https://img.shields.io/badge/Explore_my_work-f5b942?style=for-the-badge&logo=googlechrome&logoColor=0c0c0d" alt="Explore my work"></a>
