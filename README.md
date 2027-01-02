@@ -1,6 +1,8 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/Sam-Dev-studio/Sam-Dev-studio/main/assets/profile-banner.svg" alt="Sam Builds — Useful software. Built carefully." width="100%">
 
+  <img src="assets/avatar-dots.svg" alt="Sam's avatar rendered as a dot matrix" width="140">
+
   <p>
     <a href="https://sam-dev-studio.github.io/Sambuilds/">Portfolio</a>
     &nbsp;·&nbsp;
