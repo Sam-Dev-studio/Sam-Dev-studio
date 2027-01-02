@@ -14,6 +14,14 @@
 
 ---
 
+## Profile scan
+
+<p align="center">
+  <img src="assets/profile-scan.svg" alt="Live profile scan: followers, repositories, stars and languages" width="100%">
+</p>
+
+Refreshed every day by GitHub Actions, so the numbers above are always current.
+
 ## 🕹️ Play me right here
 
 A live game on this page: drop a disc and the bot answers. Every move is a real GitHub Action.
@@ -130,14 +138,6 @@ I also build small browser experiments, including [Royal Chess](https://sam-dev-
 - **Start with the problem.** Agree on the outcome before choosing a technology.
 - **Build in verifiable steps.** Keep changes small and test the important behaviour.
 - **Be clear about the result.** Document what works, what is limited, and what remains.
-
-## Profile scan
-
-<p align="center">
-  <img src="assets/profile-scan.svg" alt="Live profile scan: followers, repositories, stars and languages" width="100%">
-</p>
-
-Refreshed every day by GitHub Actions, so the numbers above are always current.
 
 ## Still learning
 
