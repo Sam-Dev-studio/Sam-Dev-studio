@@ -70,9 +70,9 @@ More projects: [pulse](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/sof
 
 **Games to play in the browser:**
 
-| ♟️ Royal Chess | 🚀 Star Siege | 🏰 Citadel Defence | ⚡ Neon Dash | 🌅 Afterglow |
-|:-:|:-:|:-:|:-:|:-:|
-| [Play](https://sam-dev-studio.github.io/Sambuilds/games/chess.html) | [Play](https://sam-dev-studio.github.io/Sambuilds/games/siege.html) | [Play](https://sam-dev-studio.github.io/Sambuilds/games/citadel.html) | [Play](https://sam-dev-studio.github.io/Sambuilds/games/neon-dash.html) | [Play](https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html) |
+| ♟️ Royal Chess | 🚀 Star Siege | 🏰 Citadel Defence | ⚡ Neon Dash | 🐍 Neon Snake | 🌅 Afterglow |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| [Play](https://sam-dev-studio.github.io/Sambuilds/games/chess.html) | [Play](https://sam-dev-studio.github.io/Sambuilds/games/siege.html) | [Play](https://sam-dev-studio.github.io/Sambuilds/games/citadel.html) | [Play](https://sam-dev-studio.github.io/Sambuilds/games/neon-dash.html) | [Play](https://sam-dev-studio.github.io/Sambuilds/games/snake.html) | [Play](https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html) |
 
 Prefer commands? The [portfolio terminal](https://sam-dev-studio.github.io/Sambuilds/#terminal) runs `help`, `projects`, `games` and `open chess`.
 

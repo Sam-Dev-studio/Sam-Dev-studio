@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150" role="img" aria-label="Languages used across Sam's projects">
-<defs><linearGradient id="e" x1="0" x2="1"><stop stop-color="#8b7bff"/><stop offset="1" stop-color="#3de6ff"/></linearGradient></defs>
+<defs><linearGradient id="e" x1="0" x2="1"><stop stop-color="#4f7bff"/><stop offset="1" stop-color="#8ab4ff"/></linearGradient></defs>
 <style>.bg{fill:#0a0b1d;stroke:#36276f}.t{font:600 16px 'Segoe UI',system-ui,sans-serif;fill:#f5f5f4}.lbl{font:13px 'Segoe UI',system-ui,sans-serif;fill:#c4c0e8}</style>
 <rect class="bg" x="1" y="1" width="958" height="148" rx="16"/><rect x="1" y="1" width="958" height="3" rx="1.5" fill="url(#e)"/>
 <text class="t" x="40" y="44">LANGUAGES ACROSS 8 PROJECT GROUPS</text>

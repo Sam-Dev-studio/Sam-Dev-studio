@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="200" viewBox="0 0 560 200" role="img">
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#fbd38d"/><stop offset="1" stop-color="#b7791f"/>
+      <stop stop-color="#8ab4ff"/><stop offset="1" stop-color="#6a5acd"/>
     </linearGradient>
   </defs>
   <rect width="560" height="200" rx="18" fill="#0b1020" stroke="url(#g)" stroke-opacity=".5"/>
-  <text x="28" y="48" fill="#fbd38d" font-family="ui-monospace,Menlo,monospace" font-size="13" letter-spacing="2">SYSTEMS</text>
+  <text x="28" y="48" fill="#8ab4ff" font-family="ui-monospace,Menlo,monospace" font-size="13" letter-spacing="2">SYSTEMS</text>
   <text x="28" y="92" fill="#f5f5f4" font-family="Inter,Segoe UI,sans-serif" font-size="28" font-weight="700">pulse</text>
   <text x="28" y="128" fill="#a3a3a3" font-family="Inter,Segoe UI,sans-serif" font-size="15">CPU · memory · uptime in the terminal</text>
   <text x="28" y="168" fill="#8a8a8f" font-family="ui-monospace,Menlo,monospace" font-size="13">python3 pulse.py --watch</text>
