@@ -1,0 +1,42 @@
+name: Community Connect Four
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: connect4
+  cancel-in-progress: false
+
+jobs:
+  move:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'c4|')
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      REPLIES: /tmp/replies.json
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Test the game
+        run: python -m unittest -q
+        working-directory: game
+      - name: Apply moves
+        run: python game/connect4.py
+      - name: Save the board
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md game/state.json
+          git diff --cached --quiet || (git commit -q -m "Connect Four: new move" && git pull --rebase -q && git push -q)
+      - name: Reply to players
+        run: python game/connect4.py --reply

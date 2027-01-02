@@ -14,6 +14,58 @@
 
 ---
 
+## 🕹️ Play me right here
+
+A live game on this page: drop a disc and the bot answers. Every move is a real GitHub Action.
+
+<!-- C4:START -->
+<div align="center">
+
+| [⬇️ 1](https://github.com/Sam-Dev-studio/Sam-Dev-studio/issues/new?title=c4%7C1&body=Just+press+%22Create%22.+The+board+updates+in+about+a+minute.) | [⬇️ 2](https://github.com/Sam-Dev-studio/Sam-Dev-studio/issues/new?title=c4%7C2&body=Just+press+%22Create%22.+The+board+updates+in+about+a+minute.) | [⬇️ 3](https://github.com/Sam-Dev-studio/Sam-Dev-studio/issues/new?title=c4%7C3&body=Just+press+%22Create%22.+The+board+updates+in+about+a+minute.) | [⬇️ 4](https://github.com/Sam-Dev-studio/Sam-Dev-studio/issues/new?title=c4%7C4&body=Just+press+%22Create%22.+The+board+updates+in+about+a+minute.) | [⬇️ 5](https://github.com/Sam-Dev-studio/Sam-Dev-studio/issues/new?title=c4%7C5&body=Just+press+%22Create%22.+The+board+updates+in+about+a+minute.) | [⬇️ 6](https://github.com/Sam-Dev-studio/Sam-Dev-studio/issues/new?title=c4%7C6&body=Just+press+%22Create%22.+The+board+updates+in+about+a+minute.) | [⬇️ 7](https://github.com/Sam-Dev-studio/Sam-Dev-studio/issues/new?title=c4%7C7&body=Just+press+%22Create%22.+The+board+updates+in+about+a+minute.) |
+| :-:|:-:|:-:|:-:|:-:|:-:|:-: |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+
+Your turn: you are 🔴. Click an arrow above a column.<br><sub>Visitors 0 · Bot 0 · Draws 0</sub>
+
+</div>
+<!-- C4:END -->
+
+## 🧭 Choose your path
+
+<details>
+<summary><b>👩‍💼 I want something built</b></summary>
+<br>
+
+Look at the [website concepts](https://sam-dev-studio.github.io/Sambuilds/), then [send a short brief](https://github.com/Sam-Dev-studio/Sambuilds/issues/new?template=project-inquiry.yml).
+</details>
+
+<details>
+<summary><b>🧑‍💻 I want to read code</b></summary>
+<br>
+
+Start with [samsh](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/samsh) (C), [frontdesk](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/frontdesk) (Node.js and SQLite) or [forge](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/forge) (Python).
+</details>
+
+<details>
+<summary><b>🎮 I just want to play</b></summary>
+<br>
+
+| [♟️ Royal Chess](https://sam-dev-studio.github.io/Sambuilds/games/chess.html) | [🚀 Star Siege](https://sam-dev-studio.github.io/Sambuilds/games/siege.html) | [🏰 Citadel](https://sam-dev-studio.github.io/Sambuilds/games/citadel.html) | [⚡ Neon Dash](https://sam-dev-studio.github.io/Sambuilds/games/neon-dash.html) | [🌅 Afterglow](https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html) |
+|:-:|:-:|:-:|:-:|:-:|
+</details>
+
+<details>
+<summary><b>⌨️ I like terminals</b></summary>
+<br>
+
+The [portfolio has one you can type into](https://sam-dev-studio.github.io/Sambuilds/#terminal). Try `help`.
+</details>
+
 ## What I build
 
 I'm Sam, a software developer focused on useful web experiences, business workflows, and practical developer tools.
@@ -67,7 +119,7 @@ I like taking a clear problem from first sketch to working software: understandi
 - **[forge](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/forge)** — scaffolds small Python CLI, C, and Node.js projects with starter tests.
 - **[tally](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/tally)** — offline terminal expense tracker using local SQLite storage.
 
-I also build small browser experiments, including [Neon Dash](https://sam-dev-studio.github.io/Sambuilds/games/neon-dash.html) and [Afterglow](https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html).
+I also build small browser experiments, including [Royal Chess](https://sam-dev-studio.github.io/Sambuilds/games/chess.html), [Star Siege](https://sam-dev-studio.github.io/Sambuilds/games/siege.html), [Citadel Defence](https://sam-dev-studio.github.io/Sambuilds/games/citadel.html), [Neon Dash](https://sam-dev-studio.github.io/Sambuilds/games/neon-dash.html) and [Afterglow](https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html).
 
 ## Tools I use
 
@@ -78,6 +130,19 @@ I also build small browser experiments, including [Neon Dash](https://sam-dev-st
 - **Start with the problem.** Agree on the outcome before choosing a technology.
 - **Build in verifiable steps.** Keep changes small and test the important behaviour.
 - **Be clear about the result.** Document what works, what is limited, and what remains.
+
+## Still learning
+
+My [growth library](GROWTH.md) lists the repositories I'm using to go further, with a 12-week plan.
+
+## Home
+
+<p align="center">
+  <img src="assets/photos/lalibela.jpg" alt="Church of Saint George, Lalibela" width="32%">
+  <img src="assets/photos/addis.jpg" alt="Addis Ababa" width="32%">
+  <img src="assets/photos/coffee.jpg" alt="Ethiopian coffee ceremony" width="32%">
+</p>
+<p align="center"><sub><a href="CREDITS.md">Photo credits</a></sub></p>
 
 ## Have a project in mind?
 
