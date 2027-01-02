@@ -27,10 +27,10 @@ A live game on this page: drop a disc and the bot answers. Every move is a real 
 | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
 | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
 | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | 🟡 | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | 🔴 | ⚪ | ⚪ | ⚪ |
 
-Your turn: you are 🔴. Click an arrow above a column.<br><sub>Visitors 0 · Bot 0 · Draws 0</sub>
+Your turn: you are 🔴. Click an arrow above a column.<br><sub>Visitors 0 · Bot 0 · Draws 0</sub><br><sub>Last move: @Sam-Dev-studio played column 4, the bot answered in column 4</sub>
 
 </div>
 <!-- C4:END -->
