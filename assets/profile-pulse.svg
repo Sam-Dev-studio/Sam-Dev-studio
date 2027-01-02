@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="120" viewBox="0 0 960 120" role="img" aria-labelledby="title desc">
 <title id="title">Sam's language mix</title>
-<desc id="desc">HTML 55%, JavaScript 14%, CSS 12%, Python 10%, C 7%</desc>
+<desc id="desc">HTML 53%, Python 20%, JavaScript 14%, CSS 8%, C 4%</desc>
 <defs><linearGradient id="edge" x1="0" x2="1"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
 <style>
 .bg{fill:#0b1020;stroke:#27304b} .title{font:600 15px system-ui,sans-serif;fill:#f3f4ff} .label{font:12px system-ui,sans-serif;fill:#b8c0d9} .cap{font:10px system-ui,sans-serif;fill:#8f9ab8;letter-spacing:1.1px}
 </style>
 <rect class="bg" x="1" y="1" width="958" height="118" rx="16"/>
 <rect x="1" y="1" width="958" height="2" rx="1" fill="url(#edge)"/>
-<text class="title" x="28" y="35">2 PUBLIC REPOSITORIES</text><text class="cap" x="932" y="35" text-anchor="end">UPDATED JAN 01, 2027 UTC</text>
-<rect x="42" y="55" width="876" height="8" rx="4" fill="#1b2238"/><rect x="42.00" y="55" width="482.77" height="8" rx="4" fill="#a855f7"/><rect x="524.77" y="55" width="124.28" height="8" rx="4" fill="#22d3ee"/><rect x="649.05" y="55" width="105.85" height="8" rx="4" fill="#6366f1"/><rect x="754.90" y="55" width="91.54" height="8" rx="4" fill="#ec4899"/><rect x="846.44" y="55" width="57.43" height="8" rx="4" fill="#93a4c7"/><circle cx="45" cy="92" r="4" fill="#a855f7"/><text x="56" y="96" class="label">HTML · 55%</text><circle cx="225" cy="92" r="4" fill="#22d3ee"/><text x="236" y="96" class="label">JavaScript · 14%</text><circle cx="405" cy="92" r="4" fill="#6366f1"/><text x="416" y="96" class="label">CSS · 12%</text><circle cx="585" cy="92" r="4" fill="#ec4899"/><text x="596" y="96" class="label">Python · 10%</text><circle cx="765" cy="92" r="4" fill="#93a4c7"/><text x="776" y="96" class="label">C · 7%</text>
+<text class="title" x="28" y="35">2 PUBLIC REPOSITORIES</text><text class="cap" x="932" y="35" text-anchor="end">UPDATED JAN 02, 2027 UTC</text>
+<rect x="42" y="55" width="876" height="8" rx="4" fill="#1b2238"/><rect x="42.00" y="55" width="468.44" height="8" rx="4" fill="#a855f7"/><rect x="510.44" y="55" width="171.53" height="8" rx="4" fill="#22d3ee"/><rect x="681.96" y="55" width="118.52" height="8" rx="4" fill="#6366f1"/><rect x="800.48" y="55" width="73.73" height="8" rx="4" fill="#ec4899"/><rect x="874.21" y="55" width="35.14" height="8" rx="4" fill="#93a4c7"/><circle cx="45" cy="92" r="4" fill="#a855f7"/><text x="56" y="96" class="label">HTML · 53%</text><circle cx="225" cy="92" r="4" fill="#22d3ee"/><text x="236" y="96" class="label">Python · 20%</text><circle cx="405" cy="92" r="4" fill="#6366f1"/><text x="416" y="96" class="label">JavaScript · 14%</text><circle cx="585" cy="92" r="4" fill="#ec4899"/><text x="596" y="96" class="label">CSS · 8%</text><circle cx="765" cy="92" r="4" fill="#93a4c7"/><text x="776" y="96" class="label">C · 4%</text>
 </svg>
