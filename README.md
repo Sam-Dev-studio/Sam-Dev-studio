@@ -31,23 +31,6 @@
 
 <sub>Refreshed every day by GitHub Actions.</sub>
 
-## Languages & projects
-
-<p align="center">
-  <img src="assets/languages.svg" alt="Languages used across Sam's projects" width="100%">
-</p>
-
-| Project | Language | Source |
-|:--|:--|:--|
-| **agentkit** | ![Python](https://img.shields.io/badge/Python-3572A5?logo=python&logoColor=white) | [code](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/agentkit) |
-| **forge** | ![Python](https://img.shields.io/badge/Python-3572A5?logo=python&logoColor=white) | [code](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/forge) |
-| **pulse** | ![Python](https://img.shields.io/badge/Python-3572A5?logo=python&logoColor=white) | [code](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/pulse) |
-| **tally** | ![Python](https://img.shields.io/badge/Python-3572A5?logo=python&logoColor=white) | [code](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/tally) |
-| **samsh** | ![C](https://img.shields.io/badge/C-555555?logo=c&logoColor=white) | [code](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/samsh) |
-| **frontdesk** | ![JavaScript](https://img.shields.io/badge/JavaScript-f1e05a?logo=javascript&logoColor=black) | [code](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/frontdesk) |
-| **Connect Four bot** | ![Python](https://img.shields.io/badge/Python-3572A5?logo=python&logoColor=white) | [code](https://github.com/Sam-Dev-studio/Sam-Dev-studio/tree/main/game) |
-| **Browser games** | ![HTML](https://img.shields.io/badge/HTML-e34c26?logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-f1e05a?logo=javascript&logoColor=black) | [code](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/games) |
-
 ## Selected work
 
 <table>
