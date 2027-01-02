@@ -131,15 +131,46 @@ I like taking a clear problem from first sketch to working software: understandi
 
 I also build small browser experiments, including [Royal Chess](https://sam-dev-studio.github.io/Sambuilds/games/chess.html), [Star Siege](https://sam-dev-studio.github.io/Sambuilds/games/siege.html), [Citadel Defence](https://sam-dev-studio.github.io/Sambuilds/games/citadel.html), [Neon Dash](https://sam-dev-studio.github.io/Sambuilds/games/neon-dash.html) and [Afterglow](https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html).
 
-## Tools I use
+## Skills
 
-**C** · **Python** · **JavaScript** · **Node.js** · **SQLite** · **HTML** · **CSS** · **Git**
+<p align="center">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+</p>
+
+| Area | What I do |
+|:--|:--|
+| **Web** | Responsive sites and landing pages, accessible layouts, clean HTML and CSS, small browser apps |
+| **Back end** | REST APIs, booking and workflow logic, SQLite storage, input validation |
+| **Tools** | Command-line tools, shells, scaffolding and automation with GitHub Actions |
+| **Quality** | Starter tests, clear READMEs, small reviewable commits, honest documentation of limits |
 
 ## How I work
 
 - **Start with the problem.** Agree on the outcome before choosing a technology.
 - **Build in verifiable steps.** Keep changes small and test the important behaviour.
 - **Be clear about the result.** Document what works, what is limited, and what remains.
+
+## Work with me (remote, global clients)
+
+I build for clients anywhere in the world, remotely, with clear written updates at every stage.
+
+| What you need | What you get |
+|:--|:--|
+| **A new website or landing page** | A responsive, accessible site with a clear message and a contact path |
+| **A booking, intake or workflow tool** | A working prototype with validation, a staff view and a simple API |
+| **A developer tool or automation** | A small, tested command-line tool or GitHub Actions workflow |
+| **A fixed-scope first step** | A short brief, a prototype and an honest estimate before any larger build |
+
+**How it works:** send a brief → I reply with questions and a scope → you approve a fixed first milestone → I deliver and document it.
+
+[**Send a project brief →**](https://github.com/Sam-Dev-studio/Sambuilds/issues/new?template=project-inquiry.yml) · [See the portfolio](https://sam-dev-studio.github.io/Sambuilds/)
 
 ## Still learning
 
