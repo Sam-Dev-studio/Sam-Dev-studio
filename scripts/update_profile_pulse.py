@@ -54,3 +54,36 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="120" viewB
 </svg>
 '''
 Path("assets/profile-pulse.svg").write_text(svg, encoding="utf-8")
+
+# "Profile scan": a terminal-style card inspired by the README walkthrough video.
+profile = get(f"https://api.github.com/users/{USER}")
+stars = sum(r.get("stargazers_count", 0) for r in repos)
+forks = sum(r.get("forks_count", 0) for r in repos)
+rows = [
+    ("user", USER),
+    ("followers", str(profile.get("followers", 0))),
+    ("public_repos", str(len(repos))),
+    ("stars_earned", str(stars)),
+    ("forks", str(forks)),
+    ("top_languages", ", ".join(name for name, _ in top[:4]) or "collecting data"),
+]
+lines = []
+for i, (key, value) in enumerate(rows):
+    y = 62 + i * 22
+    lines.append(f'<text x="28" y="{y}" class="key">{escape(key)}</text><text x="190" y="{y}" class="val">{escape(value)}</text>')
+scan = f'''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="210" viewBox="0 0 960 210" role="img" aria-labelledby="scan-title">
+<title id="scan-title">Profile scan for {escape(USER)}</title>
+<style>
+.bg{{fill:#06100c;stroke:#1d3d31}} .bar{{fill:#0f1f19}} .dot{{fill:#ff5f56}} .dot2{{fill:#ffbd2e}} .dot3{{fill:#27c93f}}
+.prompt{{font:13px ui-monospace,Consolas,monospace;fill:#5ef2b5}} .key{{font:13px ui-monospace,Consolas,monospace;fill:#7fb59d}} .val{{font:600 13px ui-monospace,Consolas,monospace;fill:#d8ffe9}} .ok{{font:12px ui-monospace,Consolas,monospace;fill:#5ef2b5}}
+</style>
+<rect class="bg" x="1" y="1" width="958" height="208" rx="14"/>
+<rect class="bar" x="1" y="1" width="958" height="28" rx="14"/>
+<circle class="dot" cx="20" cy="15" r="5"/><circle class="dot2" cx="38" cy="15" r="5"/><circle class="dot3" cx="56" cy="15" r="5"/>
+<text class="ok" x="480" y="19" text-anchor="middle">profile scan</text>
+<text class="prompt" x="28" y="48">$ scan --user {escape(USER)} --refreshed {escape(datetime.now(timezone.utc).strftime("%Y-%m-%d"))}</text>
+{''.join(lines)}
+<text class="ok" x="28" y="200">&gt; status: building in public. Updated daily by GitHub Actions.</text>
+</svg>
+'''
+Path("assets/profile-scan.svg").write_text(scan, encoding="utf-8")

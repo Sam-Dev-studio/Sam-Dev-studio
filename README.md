@@ -131,6 +131,14 @@ I also build small browser experiments, including [Royal Chess](https://sam-dev-
 - **Build in verifiable steps.** Keep changes small and test the important behaviour.
 - **Be clear about the result.** Document what works, what is limited, and what remains.
 
+## Profile scan
+
+<p align="center">
+  <img src="assets/profile-scan.svg" alt="Live profile scan: followers, repositories, stars and languages" width="100%">
+</p>
+
+Refreshed every day by GitHub Actions, so the numbers above are always current.
+
 ## Still learning
 
 My [growth library](GROWTH.md) lists the repositories I'm using to go further, with a 12-week plan.
