@@ -25,7 +25,7 @@ for repo in repos[:100]:
         continue
 top = sorted(languages.items(), key=lambda pair: pair[1], reverse=True)[:5]
 total = sum(languages.values()) or 1
-colors = ["#a855f7", "#22d3ee", "#6366f1", "#ec4899", "#93a4c7"]
+colors = ["#a855f7", "#fbd38d", "#6366f1", "#ec4899", "#93a4c7"]
 segments = []
 x = 42
 bar_width = 876
@@ -43,7 +43,7 @@ stamp = datetime.now(timezone.utc).strftime("%b %d, %Y")
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="120" viewBox="0 0 960 120" role="img" aria-labelledby="title desc">
 <title id="title">Sam's language mix</title>
 <desc id="desc">{escape(summary)}</desc>
-<defs><linearGradient id="edge" x1="0" x2="1"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<defs><linearGradient id="edge" x1="0" x2="1"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#fbd38d"/></linearGradient></defs>
 <style>
 .bg{{fill:#0b1020;stroke:#27304b}} .title{{font:600 15px system-ui,sans-serif;fill:#f3f4ff}} .label{{font:12px system-ui,sans-serif;fill:#b8c0d9}} .cap{{font:10px system-ui,sans-serif;fill:#8f9ab8;letter-spacing:1.1px}}
 </style>
@@ -74,8 +74,8 @@ for i, (key, value) in enumerate(rows):
 scan = f'''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="210" viewBox="0 0 960 210" role="img" aria-labelledby="scan-title">
 <title id="scan-title">Profile scan for {escape(USER)}</title>
 <style>
-.bg{{fill:#06100c;stroke:#1d3d31}} .bar{{fill:#0f1f19}} .dot{{fill:#ff5f56}} .dot2{{fill:#ffbd2e}} .dot3{{fill:#27c93f}}
-.prompt{{font:13px ui-monospace,Consolas,monospace;fill:#5ef2b5}} .key{{font:13px ui-monospace,Consolas,monospace;fill:#7fb59d}} .val{{font:600 13px ui-monospace,Consolas,monospace;fill:#d8ffe9}} .ok{{font:12px ui-monospace,Consolas,monospace;fill:#5ef2b5}}
+.bg{{fill:#0c0c0d;stroke:#2a2a2e}} .bar{{fill:#161618}} .dot{{fill:#ff5f56}} .dot2{{fill:#ffbd2e}} .dot3{{fill:#27c93f}}
+.prompt{{font:13px ui-monospace,Consolas,monospace;fill:#f5b942}} .key{{font:13px ui-monospace,Consolas,monospace;fill:#a3a3a3}} .val{{font:600 13px ui-monospace,Consolas,monospace;fill:#f5f5f4}} .ok{{font:12px ui-monospace,Consolas,monospace;fill:#f5b942}}
 </style>
 <rect class="bg" x="1" y="1" width="958" height="208" rx="14"/>
 <rect class="bar" x="1" y="1" width="958" height="28" rx="14"/>

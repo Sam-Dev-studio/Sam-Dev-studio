@@ -4,9 +4,9 @@
 
 <br>
 
-<a href="https://sam-dev-studio.github.io/Sambuilds/"><img src="https://img.shields.io/badge/Portfolio-5ef2b5?style=for-the-badge&logo=googlechrome&logoColor=081018" alt="Portfolio"></a>
-<a href="https://github.com/Sam-Dev-studio/Sambuilds/issues/new?template=project-inquiry.yml"><img src="https://img.shields.io/badge/Start_a_project-22d3ee?style=for-the-badge&logo=minutemailer&logoColor=081018" alt="Start a project"></a>
-<a href="https://github.com/Sam-Dev-studio/Sambuilds"><img src="https://img.shields.io/badge/Source_code-0b1f18?style=for-the-badge&logo=github&logoColor=white" alt="Source code"></a>
+<a href="https://sam-dev-studio.github.io/Sambuilds/"><img src="https://img.shields.io/badge/Portfolio-f5b942?style=for-the-badge&logo=googlechrome&logoColor=0c0c0d" alt="Portfolio"></a>
+<a href="https://github.com/Sam-Dev-studio/Sambuilds/issues/new?template=project-inquiry.yml"><img src="https://img.shields.io/badge/Start_a_project-fbd38d?style=for-the-badge&logo=minutemailer&logoColor=0c0c0d" alt="Start a project"></a>
+<a href="https://github.com/Sam-Dev-studio/Sambuilds"><img src="https://img.shields.io/badge/Source_code-1a1a1c?style=for-the-badge&logo=github&logoColor=white" alt="Source code"></a>
 
 <br><br>
 
@@ -70,7 +70,26 @@
 
 Also: [pulse](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/pulse) (system monitor) · [forge](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/forge) (project scaffolding) · [tally](https://github.com/Sam-Dev-studio/Sambuilds/tree/main/software/tally) (offline expense tracker) · games: [Royal Chess](https://sam-dev-studio.github.io/Sambuilds/games/chess.html), [Star Siege](https://sam-dev-studio.github.io/Sambuilds/games/siege.html), [Citadel](https://sam-dev-studio.github.io/Sambuilds/games/citadel.html), [Neon Dash](https://sam-dev-studio.github.io/Sambuilds/games/neon-dash.html), [Afterglow](https://sam-dev-studio.github.io/Sambuilds/games/afterglow.html)
 
-## Play a round
+## Work with me (remote, global clients)
+
+| What you need | What you get |
+|:--|:--|
+| **Website or landing page** | Responsive, accessible, with a clear message and contact path |
+| **Booking, intake or workflow tool** | A working prototype with validation, staff view and API |
+| **Developer tool or automation** | A small, tested CLI or GitHub Actions workflow |
+| **Fixed-scope first step** | Brief → prototype → honest estimate before any larger build |
+
+**What to send me:** your goal, who will use it, the rough budget range and the date you need it by. A short message is enough.
+
+**What you own:** the code and the files. You get the repository from day one.
+
+**How it works:** send a brief → I reply with questions and a scope → you approve a fixed first milestone → I deliver and document it.
+
+<p align="center"><a href="https://github.com/Sam-Dev-studio/Sambuilds/issues/new?template=project-inquiry.yml"><img src="https://img.shields.io/badge/Send_a_project_brief-f5b942?style=for-the-badge&logoColor=0c0c0d" alt="Send a project brief"></a></p>
+
+<sub>Project inquiries are public GitHub issues. Please do not include passwords, private customer data or confidential business information.</sub>
+
+## For fun: play a round
 
 A live Connect Four game on this page. Every move is a real GitHub Action.
 
@@ -90,21 +109,6 @@ Your turn: you are 🔴. Click an arrow above a column.<br><sub>Visitors 0 · Bo
 
 </div>
 <!-- C4:END -->
-
-## Work with me (remote, global clients)
-
-| What you need | What you get |
-|:--|:--|
-| **Website or landing page** | Responsive, accessible, with a clear message and contact path |
-| **Booking, intake or workflow tool** | A working prototype with validation, staff view and API |
-| **Developer tool or automation** | A small, tested CLI or GitHub Actions workflow |
-| **Fixed-scope first step** | Brief → prototype → honest estimate before any larger build |
-
-**How it works:** send a brief → I reply with questions and a scope → you approve a fixed first milestone → I deliver and document it.
-
-<p align="center"><a href="https://github.com/Sam-Dev-studio/Sambuilds/issues/new?template=project-inquiry.yml"><img src="https://img.shields.io/badge/Send_a_project_brief-5ef2b5?style=for-the-badge&logoColor=081018" alt="Send a project brief"></a></p>
-
-<sub>Project inquiries are public GitHub issues. Please do not include passwords, private customer data or confidential business information.</sub>
 
 ## Home
 
