@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="250" viewBox="0 0 560 250" role="img" aria-labelledby="title">
 <title id="title">agentkit — local skill runner for coding agents</title>
-<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8EF0C4"/><stop offset="1" stop-color="#4CCB9A"/></linearGradient></defs>
-<rect x="1" y="1" width="558" height="248" rx="18" fill="#081A13" stroke="#315343"/>
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5b942"/><stop offset="1" stop-color="#d99a2b"/></linearGradient></defs>
+<rect x="1" y="1" width="558" height="248" rx="18" fill="#0c0c0d" stroke="#3a3a3e"/>
 <rect x="1" y="1" width="558" height="4" rx="2" fill="url(#a)"/>
-<text x="28" y="40" fill="#8FE5BD" font-family="ui-monospace,Menlo,monospace" font-size="12" letter-spacing="2">DEVELOPER TOOLING  /  PYTHON</text>
-<text x="28" y="91" fill="#F1FBF5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="31" font-weight="750">agentkit</text>
-<text x="28" y="123" fill="#B0C5B9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">A local Markdown skill runner for coding agents.</text>
-<text x="28" y="203" fill="#8FE5BD" font-family="ui-monospace,Menlo,monospace" font-size="11" letter-spacing="1">OFFLINE  ·  COMPOSABLE SKILLS  ·  NO API KEY</text>
+<text x="28" y="40" fill="#f5d08a" font-family="ui-monospace,Menlo,monospace" font-size="12" letter-spacing="2">DEVELOPER TOOLING  /  PYTHON</text>
+<text x="28" y="91" fill="#f5f5f4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="31" font-weight="750">agentkit</text>
+<text x="28" y="123" fill="#a3a3a3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">A local Markdown skill runner for coding agents.</text>
+<text x="28" y="203" fill="#f5d08a" font-family="ui-monospace,Menlo,monospace" font-size="11" letter-spacing="1">OFFLINE  ·  COMPOSABLE SKILLS  ·  NO API KEY</text>
 <g transform="translate(356 47)">
-  <rect x="0" y="0" width="168" height="150" rx="10" fill="#102B20" stroke="#456C58"/>
-  <text x="13" y="23" fill="#8FE5BD" font-family="ui-monospace,monospace" font-size="10">skills/</text>
-  <path d="M13 36H155" stroke="#315343"/>
-  <g font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#DAEEE2">
+  <rect x="0" y="0" width="168" height="150" rx="10" fill="#102B20" stroke="#4a4a50"/>
+  <text x="13" y="23" fill="#f5d08a" font-family="ui-monospace,monospace" font-size="10">skills/</text>
+  <path d="M13 36H155" stroke="#3a3a3e"/>
+  <g font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#f5f5f4">
     <text x="16" y="59">› grill-me.md</text>
     <text x="16" y="81">› ship-check.md</text>
     <text x="16" y="103">› debug-loop.md</text>

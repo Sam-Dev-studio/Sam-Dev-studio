@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="250" viewBox="0 0 560 250" role="img" aria-labelledby="title">
 <title id="title">Web concepts — five responsive business-site concepts</title>
-<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8EF0C4"/><stop offset="1" stop-color="#4CCB9A"/></linearGradient></defs>
-<rect x="1" y="1" width="558" height="248" rx="18" fill="#081A13" stroke="#315343"/>
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5b942"/><stop offset="1" stop-color="#d99a2b"/></linearGradient></defs>
+<rect x="1" y="1" width="558" height="248" rx="18" fill="#0c0c0d" stroke="#3a3a3e"/>
 <rect x="1" y="1" width="558" height="4" rx="2" fill="url(#a)"/>
-<text x="28" y="40" fill="#8FE5BD" font-family="ui-monospace,Menlo,monospace" font-size="12" letter-spacing="2">WEB DESIGN  /  FRONT-END</text>
-<text x="28" y="91" fill="#F1FBF5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="31" font-weight="750">Web concepts</text>
-<text x="28" y="123" fill="#B0C5B9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">Five fictional, responsive business-site concepts.</text>
-<text x="28" y="203" fill="#8FE5BD" font-family="ui-monospace,Menlo,monospace" font-size="11" letter-spacing="1">HEALTHCARE  ·  HOSPITALITY  ·  SERVICES</text>
+<text x="28" y="40" fill="#f5d08a" font-family="ui-monospace,Menlo,monospace" font-size="12" letter-spacing="2">WEB DESIGN  /  FRONT-END</text>
+<text x="28" y="91" fill="#f5f5f4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="31" font-weight="750">Web concepts</text>
+<text x="28" y="123" fill="#a3a3a3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">Five fictional, responsive business-site concepts.</text>
+<text x="28" y="203" fill="#f5d08a" font-family="ui-monospace,Menlo,monospace" font-size="11" letter-spacing="1">HEALTHCARE  ·  HOSPITALITY  ·  SERVICES</text>
 <g transform="translate(366 48)">
-  <rect x="0" y="0" width="158" height="148" rx="10" fill="#102B20" stroke="#456C58"/>
+  <rect x="0" y="0" width="158" height="148" rx="10" fill="#102B20" stroke="#4a4a50"/>
   <rect x="0" y="0" width="158" height="18" rx="10" fill="#183A2B"/>
-  <circle cx="12" cy="9" r="2.5" fill="#8FE5BD"/><circle cx="22" cy="9" r="2.5" fill="#759B86"/><circle cx="32" cy="9" r="2.5" fill="#759B86"/>
+  <circle cx="12" cy="9" r="2.5" fill="#f5d08a"/><circle cx="22" cy="9" r="2.5" fill="#759B86"/><circle cx="32" cy="9" r="2.5" fill="#759B86"/>
   <rect x="13" y="32" width="59" height="6" rx="3" fill="#D7EEE1"/>
   <rect x="13" y="45" width="87" height="4" rx="2" fill="#6D927D"/>
   <rect x="13" y="60" width="132" height="52" rx="6" fill="#254B38"/>
   <path d="M13 101L51 76L83 94L112 67L145 89V112H13Z" fill="#5AA67E" opacity=".65"/>
-  <rect x="13" y="122" width="49" height="13" rx="6" fill="#5EF2B5"/>
+  <rect x="13" y="122" width="49" height="13" rx="6" fill="#f5b942"/>
   <rect x="70" y="126" width="69" height="5" rx="2.5" fill="#6D927D"/>
 </g>
 </svg>
